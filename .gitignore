@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.safetensors
+!patches/*.safetensors
+*.pt
+*.bin
+.DS_Store

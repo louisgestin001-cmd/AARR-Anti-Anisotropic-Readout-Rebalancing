@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "AARR: Anti-Anisotropic Readout Rebalancing"
+message: "If you use this experimental method, please cite the repository and the exact commit/release used."
+type: software
+version: 0.1.0
+date-released: 2026-08-11
+authors:
+  - name: "AARR contributors"

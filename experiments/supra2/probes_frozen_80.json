@@ -1,0 +1,402 @@
+[
+  {
+    "category": "geo",
+    "prompt": "The capital of Switzerland is",
+    "target": " Bern"
+  },
+  {
+    "category": "geo",
+    "prompt": "The capital of the Netherlands is",
+    "target": " Amsterdam"
+  },
+  {
+    "category": "geo",
+    "prompt": "The capital of South Korea is",
+    "target": " Seoul"
+  },
+  {
+    "category": "geo",
+    "prompt": "The capital of Thailand is",
+    "target": " Bangkok"
+  },
+  {
+    "category": "geo",
+    "prompt": "The capital of Mexico is",
+    "target": " Mexico"
+  },
+  {
+    "category": "geo",
+    "prompt": "Japan is in",
+    "target": " Asia"
+  },
+  {
+    "category": "geo",
+    "prompt": "Brazil is in South",
+    "target": " America"
+  },
+  {
+    "category": "geo",
+    "prompt": "France is in",
+    "target": " Europe"
+  },
+  {
+    "category": "geo",
+    "prompt": "Egypt is in",
+    "target": " Africa"
+  },
+  {
+    "category": "sequence",
+    "prompt": "March comes before",
+    "target": " April"
+  },
+  {
+    "category": "sequence",
+    "prompt": "April comes before",
+    "target": " May"
+  },
+  {
+    "category": "sequence",
+    "prompt": "June comes before",
+    "target": " July"
+  },
+  {
+    "category": "sequence",
+    "prompt": "August comes before",
+    "target": " September"
+  },
+  {
+    "category": "sequence",
+    "prompt": "October comes before",
+    "target": " November"
+  },
+  {
+    "category": "sequence",
+    "prompt": "Saturday comes before",
+    "target": " Sunday"
+  },
+  {
+    "category": "sequence",
+    "prompt": "Wednesday comes before",
+    "target": " Thursday"
+  },
+  {
+    "category": "world",
+    "prompt": "A lemon is usually",
+    "target": " yellow"
+  },
+  {
+    "category": "world",
+    "prompt": "Coal is usually",
+    "target": " black"
+  },
+  {
+    "category": "world",
+    "prompt": "Blood is usually",
+    "target": " red"
+  },
+  {
+    "category": "world",
+    "prompt": "Milk is usually",
+    "target": " white"
+  },
+  {
+    "category": "world",
+    "prompt": "We smell with our",
+    "target": " nose"
+  },
+  {
+    "category": "world",
+    "prompt": "We taste with our",
+    "target": " tongue"
+  },
+  {
+    "category": "world",
+    "prompt": "We walk with our",
+    "target": " legs"
+  },
+  {
+    "category": "world",
+    "prompt": "We clap with our",
+    "target": " hands"
+  },
+  {
+    "category": "world",
+    "prompt": "A baby dog is a",
+    "target": " puppy"
+  },
+  {
+    "category": "world",
+    "prompt": "A male parent is a",
+    "target": " father"
+  },
+  {
+    "category": "world",
+    "prompt": "A female parent is a",
+    "target": " mother"
+  },
+  {
+    "category": "science2",
+    "prompt": "H2O is",
+    "target": " water"
+  },
+  {
+    "category": "science2",
+    "prompt": "The Earth orbits the",
+    "target": " Sun"
+  },
+  {
+    "category": "science2",
+    "prompt": "The Moon orbits the",
+    "target": " Earth"
+  },
+  {
+    "category": "science2",
+    "prompt": "Sound travels through",
+    "target": " air"
+  },
+  {
+    "category": "science2",
+    "prompt": "A square has four",
+    "target": " sides"
+  },
+  {
+    "category": "science2",
+    "prompt": "A pentagon has five",
+    "target": " sides"
+  },
+  {
+    "category": "science2",
+    "prompt": "A hexagon has six",
+    "target": " sides"
+  },
+  {
+    "category": "science2",
+    "prompt": "A cube is three",
+    "target": " dimensional"
+  },
+  {
+    "category": "language",
+    "prompt": "The plural of child is",
+    "target": " children"
+  },
+  {
+    "category": "language",
+    "prompt": "The plural of man is",
+    "target": " men"
+  },
+  {
+    "category": "language",
+    "prompt": "The plural of woman is",
+    "target": " women"
+  },
+  {
+    "category": "language",
+    "prompt": "The past tense of talk is",
+    "target": " talked"
+  },
+  {
+    "category": "language",
+    "prompt": "The past tense of look is",
+    "target": " looked"
+  },
+  {
+    "category": "language",
+    "prompt": "The opposite of up is",
+    "target": " down"
+  },
+  {
+    "category": "language",
+    "prompt": "The opposite of left is",
+    "target": " right"
+  },
+  {
+    "category": "language",
+    "prompt": "The opposite of open is",
+    "target": " closed"
+  },
+  {
+    "category": "language",
+    "prompt": "The opposite of big is",
+    "target": " small"
+  },
+  {
+    "category": "language",
+    "prompt": "The opposite of happy is",
+    "target": " sad"
+  },
+  {
+    "category": "language",
+    "prompt": "The opposite of early is",
+    "target": " late"
+  },
+  {
+    "category": "tech",
+    "prompt": "CPU stands for central processing",
+    "target": " unit"
+  },
+  {
+    "category": "tech",
+    "prompt": "HTML is used for web",
+    "target": " pages"
+  },
+  {
+    "category": "tech",
+    "prompt": "Python is a programming",
+    "target": " language"
+  },
+  {
+    "category": "tech",
+    "prompt": "A keyboard is an input",
+    "target": " device"
+  },
+  {
+    "category": "tech",
+    "prompt": "A monitor is an output",
+    "target": " device"
+  },
+  {
+    "category": "tech",
+    "prompt": "Binary uses zero and",
+    "target": " one"
+  },
+  {
+    "category": "common2",
+    "prompt": "A week has seven",
+    "target": " days"
+  },
+  {
+    "category": "common2",
+    "prompt": "A year has twelve",
+    "target": " months"
+  },
+  {
+    "category": "common2",
+    "prompt": "A minute has sixty",
+    "target": " seconds"
+  },
+  {
+    "category": "common2",
+    "prompt": "An hour has sixty",
+    "target": " minutes"
+  },
+  {
+    "category": "common2",
+    "prompt": "A dozen means",
+    "target": " twelve"
+  },
+  {
+    "category": "common2",
+    "prompt": "A pair means",
+    "target": " two"
+  },
+  {
+    "category": "common2",
+    "prompt": "A bicycle has two",
+    "target": " wheels"
+  },
+  {
+    "category": "common2",
+    "prompt": "A tricycle has three",
+    "target": " wheels"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "He brushed his",
+    "target": " teeth"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "She tied her",
+    "target": " shoes"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "They went to",
+    "target": " sleep"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "The phone began to",
+    "target": " ring"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "He turned on the",
+    "target": " light"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "She read a",
+    "target": " book"
+  },
+  {
+    "category": "cloze2",
+    "prompt": "He drove the",
+    "target": " car"
+  },
+  {
+    "category": "word_math",
+    "prompt": "One plus two equals",
+    "target": " three"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Two plus two equals",
+    "target": " four"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Three plus two equals",
+    "target": " five"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Four plus two equals",
+    "target": " six"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Five plus two equals",
+    "target": " seven"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Six plus two equals",
+    "target": " eight"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Seven plus two equals",
+    "target": " nine"
+  },
+  {
+    "category": "word_math",
+    "prompt": "One plus three equals",
+    "target": " four"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Two plus three equals",
+    "target": " five"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Three plus three equals",
+    "target": " six"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Four plus three equals",
+    "target": " seven"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Five plus three equals",
+    "target": " eight"
+  },
+  {
+    "category": "word_math",
+    "prompt": "Six plus three equals",
+    "target": " nine"
+  }
+]

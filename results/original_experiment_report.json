@@ -1,0 +1,94 @@
+{
+  "method": "AARR (Anti-Anisotropic Readout Rebalancing)",
+  "status": "promising single-model result; not yet a major discovery until cross-model/dataset replication",
+  "model": {
+    "architecture": "Qwen3",
+    "parameters": 100684032,
+    "hidden_size": 768,
+    "layers": 12,
+    "vocab_size": 32768,
+    "tied_embeddings": true
+  },
+  "weight_geometry": {
+    "embedding_dimension_rms_max_over_min": 5.289122581481934,
+    "corr_embedding_dim_rms_vs_final_rmsnorm_weight": 0.6150739789009094
+  },
+  "edit": {
+    "beta": 0.05,
+    "global_scale": 0.95,
+    "formula": "r_j=sqrt(mean_token E[token,j]^2); w_j_new = w_j*(geomean(r)/r_j)^beta; RMS(w_new) matched to RMS(w); then multiply all w_new by global_scale",
+    "changed_tensor": "model.norm.weight",
+    "changed_parameters": 768,
+    "training_gradients": 0
+  },
+  "initial_56_probes": {
+    "baseline": {
+      "top1": 0.39285714285714285,
+      "top10": 0.7678571428571429,
+      "mean_rank": 11.642857142857142
+    },
+    "beta_0.1_geometry_only": {
+      "top1": 0.42857142857142855,
+      "top10": 0.8571428571428571,
+      "mean_rank": 8.892857142857142
+    },
+    "note": "beta=0.1 was exploratory; frozen final candidate uses beta=0.05 for better language-model tradeoff"
+  },
+  "frozen_new_49_probe_holdout": {
+    "baseline": {
+      "top1": 0.3673469387755102,
+      "top10": 0.6938775510204082,
+      "mean_logp": -3.0409619561871706,
+      "mean_rank": 16.714285714285715
+    },
+    "AARR_beta_0.05_scale_0.95": {
+      "top1": 0.40816326530612246,
+      "top10": 0.6938775510204082,
+      "mean_logp": -3.009559286188106,
+      "mean_rank": 15.16326530612245
+    },
+    "rank_changes": {
+      "improved": 22,
+      "worsened": 2,
+      "same": 25
+    }
+  },
+  "frozen_new_prose_ablation_126_tokens": {
+    "baseline": {
+      "ppl": 65.84964752197266,
+      "next_token_top1": 0.2777777777777778
+    },
+    "scalar_0.95_only": {
+      "ppl": 62.58285140991211,
+      "next_token_top1": 0.2777777777777778
+    },
+    "beta_0.05_geometry_only": {
+      "ppl": 62.06779479980469,
+      "next_token_top1": 0.30952380952380953
+    },
+    "combined": {
+      "ppl": 59.772640228271484,
+      "next_token_top1": 0.30952380952380953
+    }
+  },
+  "greedy_generation_checks": {
+    "The capital of Sweden is": {
+      "baseline": " Stockholm, and the city is known for its stunning architecture and",
+      "edit": " Stockholm, and it is the largest city in the world."
+    },
+    "2+3=": {
+      "baseline": "1\\n\\nSo, the answer is 1.\\n",
+      "edit": "1\\n\\nSo, the answer is 1.\\n"
+    },
+    "sky_chat": {
+      "result": "essentially unchanged repetitive output in both"
+    }
+  },
+  "next_tests": [
+    "replicate on at least 5 independently trained checkpoints",
+    "evaluate WikiText/C4-like heldout perplexity",
+    "evaluate ARC/HellaSwag/MMLU-style multiple choice",
+    "compare tied vs untied models",
+    "test whether beta can be derived without calibration and whether optimum correlates with embedding/final-norm anisotropy"
+  ]
+}

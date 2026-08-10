@@ -1,0 +1,34 @@
+{
+  "The largest ocean on Earth is": {
+    "baseline": " the Pacific Ocean, which covers about 70% of",
+    "sparse": " the Pacific Ocean, which covers approximately 70% of"
+  },
+  "A computer is a machine that": {
+    "baseline": " can perform a specific task, such as reading, writing,",
+    "sparse": " can perform tasks such as reading, writing, and arithmetic operations"
+  },
+  "Once upon a time, there was": {
+    "baseline": " a man named John, who was a young man of about",
+    "sparse": " a man named John, who was a young man of about"
+  },
+  "The opposite of north is": {
+    "baseline": " south.\n\nThe north is the north, and the",
+    "sparse": " south.\n\nThe north is the north, and the"
+  },
+  "In mathematics, a circle is": {
+    "baseline": " a geometric shape that is defined by a line segment connecting two",
+    "sparse": " a geometric shape that is defined by a circle centered at the"
+  },
+  "The human brain is": {
+    "baseline": " a complex system that is constantly evolving and adapting to new information",
+    "sparse": " a complex system that is constantly evolving and adapting to new information"
+  },
+  "If you heat ice, it": {
+    "baseline": " will melt, and the water will freeze.\n\nThe",
+    "sparse": " will melt, but it will not melt.\n\nThe"
+  },
+  "The capital city of Switzerland is": {
+    "baseline": " Bern, and the largest city is Bern.\n\nThe",
+    "sparse": " Bern, and it is the largest city in Switzerland.\n"
+  }
+}

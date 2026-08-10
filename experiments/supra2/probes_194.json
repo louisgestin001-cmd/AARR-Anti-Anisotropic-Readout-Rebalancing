@@ -1,0 +1,972 @@
+[
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+0=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+1=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+2=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+3=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+4=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+5=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+6=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+7=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+8=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "0+9=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+0=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+1=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+2=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+3=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+4=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+5=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+6=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+7=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "1+8=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+0=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+1=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+2=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+3=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+4=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+5=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+6=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "2+7=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+0=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+1=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+2=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+3=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+4=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+5=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "3+6=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "4+0=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "4+1=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "4+2=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "4+3=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "4+4=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "4+5=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "5+0=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "5+1=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "5+2=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "5+3=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "5+4=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "6+0=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "6+1=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "6+2=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "6+3=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "7+0=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "7+1=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "7+2=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "8+0=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "8+1=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_add",
+    "prompt": "9+0=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "2-0=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "2-1=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "2-2=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "3-0=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "3-1=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "3-2=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "3-3=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "4-0=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "4-1=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "4-2=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "4-3=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "4-4=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "5-0=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "5-1=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "5-2=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "5-3=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "5-4=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "5-5=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-0=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-1=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-2=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-3=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-4=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-5=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "6-6=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-0=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-1=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-2=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-3=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-4=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-5=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-6=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "7-7=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-0=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-1=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-2=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-3=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-4=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-5=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-6=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-7=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "8-8=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-0=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-1=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-2=",
+    "target": "7"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-3=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-4=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-5=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-6=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-7=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-8=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_sub",
+    "prompt": "9-9=",
+    "target": "0"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "1*1=",
+    "target": "1"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "1*2=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "1*3=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "1*4=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "1*5=",
+    "target": "5"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "2*1=",
+    "target": "2"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "2*2=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "2*3=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "2*4=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "3*1=",
+    "target": "3"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "3*2=",
+    "target": "6"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "3*3=",
+    "target": "9"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "4*1=",
+    "target": "4"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "4*2=",
+    "target": "8"
+  },
+  {
+    "category": "arithmetic_mul",
+    "prompt": "5*1=",
+    "target": "5"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Germany is",
+    "target": " Berlin"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Italy is",
+    "target": " Rome"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Spain is",
+    "target": " Madrid"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Japan is",
+    "target": " Tokyo"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of China is",
+    "target": " Beijing"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Russia is",
+    "target": " Moscow"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Canada is",
+    "target": " Ottawa"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of India is",
+    "target": " Delhi"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Egypt is",
+    "target": " Cairo"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Greece is",
+    "target": " Athens"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Austria is",
+    "target": " Vienna"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Belgium is",
+    "target": " Brussels"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Ireland is",
+    "target": " Dublin"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Denmark is",
+    "target": " Copenhagen"
+  },
+  {
+    "category": "capital",
+    "prompt": "The capital of Poland is",
+    "target": " Warsaw"
+  },
+  {
+    "category": "science",
+    "prompt": "Water freezes at zero degrees",
+    "target": " Celsius"
+  },
+  {
+    "category": "science",
+    "prompt": "The planet closest to the Sun is",
+    "target": " Mercury"
+  },
+  {
+    "category": "science",
+    "prompt": "The largest planet is",
+    "target": " Jupiter"
+  },
+  {
+    "category": "science",
+    "prompt": "Humans breathe in",
+    "target": " oxygen"
+  },
+  {
+    "category": "science",
+    "prompt": "Plants absorb carbon",
+    "target": " dioxide"
+  },
+  {
+    "category": "science",
+    "prompt": "The chemical symbol for gold is",
+    "target": " Au"
+  },
+  {
+    "category": "science",
+    "prompt": "The center of an atom is the",
+    "target": " nucleus"
+  },
+  {
+    "category": "science",
+    "prompt": "Earth has one natural",
+    "target": " moon"
+  },
+  {
+    "category": "science",
+    "prompt": "A triangle has three",
+    "target": " sides"
+  },
+  {
+    "category": "semantic",
+    "prompt": "The opposite of hot is",
+    "target": " cold"
+  },
+  {
+    "category": "semantic",
+    "prompt": "The opposite of old is",
+    "target": " young"
+  },
+  {
+    "category": "semantic",
+    "prompt": "The opposite of fast is",
+    "target": " slow"
+  },
+  {
+    "category": "semantic",
+    "prompt": "The opposite of light is",
+    "target": " dark"
+  },
+  {
+    "category": "semantic",
+    "prompt": "A dog is an",
+    "target": " animal"
+  },
+  {
+    "category": "semantic",
+    "prompt": "A rose is a",
+    "target": " flower"
+  },
+  {
+    "category": "semantic",
+    "prompt": "An apple is a",
+    "target": " fruit"
+  },
+  {
+    "category": "semantic",
+    "prompt": "A violin is a musical",
+    "target": " instrument"
+  },
+  {
+    "category": "semantic",
+    "prompt": "A doctor works in a",
+    "target": " hospital"
+  },
+  {
+    "category": "semantic",
+    "prompt": "A teacher works in a",
+    "target": " school"
+  },
+  {
+    "category": "semantic",
+    "prompt": "Birds can",
+    "target": " fly"
+  },
+  {
+    "category": "semantic",
+    "prompt": "Fish can",
+    "target": " swim"
+  },
+  {
+    "category": "grammar",
+    "prompt": "One cat, two",
+    "target": " cats"
+  },
+  {
+    "category": "grammar",
+    "prompt": "One dog, two",
+    "target": " dogs"
+  },
+  {
+    "category": "grammar",
+    "prompt": "One book, two",
+    "target": " books"
+  },
+  {
+    "category": "grammar",
+    "prompt": "Past tense of walk is",
+    "target": " walked"
+  },
+  {
+    "category": "grammar",
+    "prompt": "Past tense of play is",
+    "target": " played"
+  },
+  {
+    "category": "grammar",
+    "prompt": "Past tense of jump is",
+    "target": " jumped"
+  },
+  {
+    "category": "grammar",
+    "prompt": "She is a woman. He is a",
+    "target": " man"
+  },
+  {
+    "category": "grammar",
+    "prompt": "He is tall. She is",
+    "target": " tall"
+  },
+  {
+    "category": "code",
+    "prompt": "In Python, a function begins with",
+    "target": " def"
+  },
+  {
+    "category": "code",
+    "prompt": "In Python, true is written",
+    "target": " True"
+  },
+  {
+    "category": "code",
+    "prompt": "In Python, false is written",
+    "target": " False"
+  },
+  {
+    "category": "code",
+    "prompt": "In Python, a list starts with",
+    "target": " ["
+  },
+  {
+    "category": "code",
+    "prompt": "In Python, a dictionary starts with",
+    "target": " {"
+  },
+  {
+    "category": "common",
+    "prompt": "Monday comes before",
+    "target": " Tuesday"
+  },
+  {
+    "category": "common",
+    "prompt": "January comes before",
+    "target": " February"
+  },
+  {
+    "category": "common",
+    "prompt": "The day after Friday is",
+    "target": " Saturday"
+  },
+  {
+    "category": "common",
+    "prompt": "There are seven days in a",
+    "target": " week"
+  },
+  {
+    "category": "common",
+    "prompt": "There are twelve months in a",
+    "target": " year"
+  },
+  {
+    "category": "common",
+    "prompt": "A century has one hundred",
+    "target": " years"
+  },
+  {
+    "category": "cloze",
+    "prompt": "The cat sat on the",
+    "target": " mat"
+  },
+  {
+    "category": "cloze",
+    "prompt": "He opened the door with a",
+    "target": " key"
+  },
+  {
+    "category": "cloze",
+    "prompt": "She drank a glass of",
+    "target": " water"
+  },
+  {
+    "category": "cloze",
+    "prompt": "The sun rises in the",
+    "target": " east"
+  },
+  {
+    "category": "cloze",
+    "prompt": "The sun sets in the",
+    "target": " west"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Snow is usually",
+    "target": " white"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Grass is usually",
+    "target": " green"
+  },
+  {
+    "category": "cloze",
+    "prompt": "A clear daytime sky is",
+    "target": " blue"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Fire is",
+    "target": " hot"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Ice is",
+    "target": " cold"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Birds build",
+    "target": " nests"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Bees make",
+    "target": " honey"
+  },
+  {
+    "category": "cloze",
+    "prompt": "Cows produce",
+    "target": " milk"
+  },
+  {
+    "category": "cloze",
+    "prompt": "A knife is used to",
+    "target": " cut"
+  },
+  {
+    "category": "cloze",
+    "prompt": "A pen is used to",
+    "target": " write"
+  },
+  {
+    "category": "cloze",
+    "prompt": "We hear with our",
+    "target": " ears"
+  },
+  {
+    "category": "cloze",
+    "prompt": "We see with our",
+    "target": " eyes"
+  }
+]

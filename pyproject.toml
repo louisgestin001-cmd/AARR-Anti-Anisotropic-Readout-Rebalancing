@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aarr-readout"
+version = "0.1.0"
+description = "Anti-Anisotropic Readout Rebalancing for Transformer language models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["torch>=2.1", "safetensors>=0.4"]
+
+[project.optional-dependencies]
+experiments = ["regex>=2023.0"]
+test = ["pytest>=7"]
+
+[project.scripts]
+aarr = "aarr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
